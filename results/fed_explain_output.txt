@@ -1,0 +1,43 @@
+
+===== FED: 40 events, 60 contracts; AL = 0.493 [0.3, 0.75]
+Missing movement sum(u) - sum(m) = 3.401  (negative = too much movement)
+
+By the price of the more likely side (favourite) at the start:
+ favourite    n avg price    won uncertainty  movement     AL share of gap
+    50-75c   14     0.665  0.786       3.047     1.111   0.36          57%
+    75-90c   17     0.838  0.941       2.278     1.475   0.65          24%
+      >90c   29     0.949  0.966       1.386     0.725   0.52          19%
+
+AL without favourites above 90c: 0.486 [0.28, 0.77]  (31 contracts)
+Favourites above 90c: 29 contracts, won 28; expected wins at their prices 27.5
+  path movement (excl. final jump) 0.6964 of total 0.7248
+
+===== UNEMPLOYMENT: 63 events, 391 contracts; AL = 1.128 [0.94, 1.34]
+Missing movement sum(u) - sum(m) = -6.454  (negative = too much movement)
+
+By the price of the more likely side (favourite) at the start:
+ favourite    n avg price    won uncertainty  movement     AL share of gap
+    50-75c  124     0.630  0.637      28.203    32.198   1.14          62%
+    75-90c  102     0.832  0.824      14.128    16.140   1.14          31%
+      >90c  165     0.949  0.994       7.913     8.360   1.06           7%
+
+AL without favourites above 90c: 1.142 [0.97, 1.32]  (226 contracts)
+Favourites above 90c: 165 contracts, won 164; expected wins at their prices 156.6
+  path movement (excl. final jump) 7.0633 of total 8.3604
+
+===== LIMITS TO ARBITRAGE: buying Fed favourites priced above 90c, 30 days out (29 with a two-sided quote)
+average midpoint 0.949, average cost at the ask 0.960, average fee 0.27c
+won 28 of 29; average profit per contract +0.32c (max possible if all win: 3.77c)
+return on money tied up for ~30 days: +0.33%
+
+===== FAVOURITES 50-90c: path vs final jump, and favourites' win rate
+         Fed fav 50-75c: n= 14  expected wins    9.3  actual  11  P(>= actual | fair) = 0.254   path share of movement 97%  AL 0.36
+         Fed fav 75-90c: n= 17  expected wins   14.2  actual  16  P(>= actual | fair) = 0.211   path share of movement 74%  AL 0.65
+         Fed fav 50-97c: n= 60  expected wins   51.1  actual  55  P(>= actual | fair) = 0.088   path share of movement 87%  AL 0.49
+Unemployment fav 50-75c: n=124  expected wins   78.1  actual  79  P(>= actual | fair) = 0.474   path share of movement 21%  AL 1.14
+Unemployment fav 75-90c: n=102  expected wins   84.8  actual  84  P(>= actual | fair) = 0.646   path share of movement 27%  AL 1.14
+Unemployment fav 50-97c: n=391  expected wins  319.5  actual 327  P(>= actual | fair) = 0.162   path share of movement 32%  AL 1.13
+
+===== DRIFT: average change in the favourite's price from 30 days out to the last price before the result
+         Fed: mean drift +5.9c [+0.0, +10.9]   favourite's price at the end 0.911 vs start 0.851; share of contracts drifting towards the favourite 88%
+Unemployment: mean drift +1.7c [+0.7, +2.8]   favourite's price at the end 0.835 vs start 0.817; share of contracts drifting towards the favourite 73%

@@ -1,0 +1,63 @@
+
+A. BUY THE FAVOURITE (priced 50-97c, spread <=10c), HOLD TO SETTLEMENT — $ profit per contract
+horizon group                 measure  trades  events  avg_cost  win_rate  profit_per_contract   ci_lo   ci_hi
+  T-30d   fed             before fees      58      38     0.860     0.914               0.0540 -0.0202  0.1173
+  T-30d   fed    after fees (100-lot)      58      38     0.860     0.914               0.0466 -0.0261  0.1105
+  T-30d   fed after fees (1 contract)      58      38     0.860     0.914               0.0410 -0.0327  0.1082
+  T-30d unemp             before fees     188      35     0.834     0.814              -0.0202 -0.0692  0.0293
+  T-30d unemp    after fees (100-lot)     188      35     0.834     0.814              -0.0285 -0.0769  0.0193
+  T-30d unemp after fees (1 contract)     188      35     0.834     0.814              -0.0343 -0.0809  0.0124
+  T-14d   fed             before fees      39      31     0.884     0.897               0.0133 -0.0718  0.0897
+  T-14d   fed    after fees (100-lot)      39      31     0.884     0.897               0.0073 -0.0792  0.0851
+  T-14d   fed after fees (1 contract)      39      31     0.884     0.897               0.0013 -0.0829  0.0788
+  T-14d unemp             before fees     269      61     0.828     0.799              -0.0283 -0.0702  0.0103
+  T-14d unemp    after fees (100-lot)     269      61     0.828     0.799              -0.0369 -0.0767  0.0041
+  T-14d unemp after fees (1 contract)     269      61     0.828     0.799              -0.0425 -0.0826 -0.0040
+   T-7d   fed             before fees      35      27     0.909     0.943               0.0340 -0.0665  0.1095
+   T-7d   fed    after fees (100-lot)      35      27     0.909     0.943               0.0289 -0.0624  0.1038
+   T-7d   fed after fees (1 contract)      35      27     0.909     0.943               0.0229 -0.0738  0.0987
+   T-7d unemp             before fees     262      59     0.827     0.782              -0.0442 -0.0863 -0.0046
+   T-7d unemp    after fees (100-lot)     262      59     0.827     0.782              -0.0530 -0.0965 -0.0138
+   T-7d unemp after fees (1 contract)     262      59     0.827     0.782              -0.0585 -0.0985 -0.0186
+   T-1d   fed             before fees      22      19     0.911     1.000               0.0886  0.0550  0.1380
+   T-1d   fed    after fees (100-lot)      22      19     0.911     1.000               0.0836  0.0521  0.1293
+   T-1d   fed after fees (1 contract)      22      19     0.911     1.000               0.0773  0.0450  0.1195
+   T-1d unemp             before fees     250      62     0.820     0.804              -0.0164 -0.0552  0.0206
+   T-1d unemp    after fees (100-lot)     250      62     0.820     0.804              -0.0254 -0.0629  0.0149
+   T-1d unemp after fees (1 contract)     250      62     0.820     0.804              -0.0309 -0.0722  0.0070
+
+B. FAVOURITE-LONGSHOT: net return per $1 staked, by price of the side bought (after spread + fees)
+horizon group price_of_side_bought  positions  events  win_rate  avg_price  net_return_per_dollar  ci_lo  ci_hi
+   T-7d unemp                 <10c        123      48     0.016      0.057                 -0.894 -1.066 -0.632
+   T-7d unemp               10-25c         74      50     0.189      0.164                  0.195 -0.364  0.739
+   T-7d unemp               25-50c         98      56     0.408      0.364                  0.049 -0.140  0.242
+   T-7d unemp               50-75c         93      55     0.559      0.648                 -0.168 -0.278 -0.059
+   T-7d unemp               75-90c         69      43     0.797      0.841                 -0.060 -0.169  0.044
+   T-7d unemp                 >90c        141      48     0.965      0.964                 -0.002 -0.033  0.027
+  T-30d unemp                 <10c         66      27     0.000      0.065                 -1.065 -1.066 -1.065
+  T-30d unemp               10-25c         63      31     0.159      0.168                 -0.140 -0.697  0.531
+  T-30d unemp               25-50c         66      31     0.364      0.374                 -0.026 -0.307  0.228
+  T-30d unemp               50-75c         58      31     0.638      0.636                 -0.021 -0.126  0.098
+  T-30d unemp               75-90c         56      29     0.768      0.837                 -0.097 -0.229  0.019
+  T-30d unemp                 >90c         87      28     0.966      0.965                 -0.002 -0.046  0.036
+  T-30d   fed                 <10c         72      37     0.014      0.039                 -0.913 -1.068 -0.577
+  T-30d   fed               10-25c         16      16     0.062      0.176                 -0.710 -1.059 -0.015
+  T-30d   fed               25-50c         14      14     0.214      0.346                 -0.398 -1.045  0.381
+  T-30d   fed               50-75c         13      13     0.769      0.670                  0.124 -0.259  0.437
+  T-30d   fed               75-90c         17      17     0.941      0.839                  0.114 -0.040  0.203
+  T-30d   fed                 >90c         72      37     0.986      0.977                  0.007 -0.023  0.024
+   T-7d   fed                 <10c         48      32     0.042      0.040                 -0.422 -1.068  0.563
+   T-7d   fed               10-25c          9       9     0.000      0.162                 -1.059 -1.060 -1.057
+   T-7d   fed               25-50c          2       2     0.000      0.465                 -1.037 -1.039 -1.036
+   T-7d   fed               50-75c          2       2     1.000      0.550                  0.789  0.724  0.854
+   T-7d   fed               75-90c          9       9     1.000      0.854                  0.163  0.129  0.203
+   T-7d   fed                 >90c         48      32     0.958      0.974                 -0.019 -0.082  0.026
+
+C. BET ON REVERSAL OF A >=2c DAILY MOVE, HOLD 1 DAY — $ profit per contract
+group             measure  trades  events  avg_half_spread  profit_per_contract   ci_lo   ci_hi
+  fed  gross (mid to mid)     643      42           0.0241               0.0070  0.0005  0.0128
+  fed        after spread     643      42           0.0241              -0.0171 -0.0236 -0.0107
+  fed after spread + fees     643      42           0.0241              -0.0363 -0.0433 -0.0299
+unemp  gross (mid to mid)    1701      63           0.1022               0.0165  0.0104  0.0230
+unemp        after spread    1701      63           0.1022              -0.0857 -0.1075 -0.0653
+unemp after spread + fees    1701      63           0.1022              -0.1076 -0.1313 -0.0872

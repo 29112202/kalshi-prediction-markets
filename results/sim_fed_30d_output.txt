@@ -1,0 +1,18 @@
+Real Fed sample: 40 events, 60 contracts; AL = 0.493, path-free = 0.684
+2000 simulated efficient markets per setting
+
+  news arrives  info by close  mean AL  P(AL<=real)  P(path-free<=real)
+   10% of days              1    0.999        0.004               0.083
+   10% of days              4    0.995        0.002               0.083
+   10% of days             16    0.999        0.004               0.085
+   30% of days              1    0.997        0.003               0.089
+   30% of days              4    0.995        0.003               0.085
+   30% of days             16    0.994        0.003               0.089
+  100% of days              1    0.997        0.002               0.092
+  100% of days              4    0.999        0.001               0.083
+  100% of days             16    1.000        0.001               0.089
+
+Linked meetings (same-year correlation rho), news on 30% of days, info by close = 4
+  rho=0.25: mean AL 0.991, sd 0.217, P(AL<=real) 0.002, P(path-free<=real) 0.102
+  rho=0.5: mean AL 0.994, sd 0.219, P(AL<=real) 0.002, P(path-free<=real) 0.138
+  rho=0.75: mean AL 0.997, sd 0.228, P(AL<=real) 0.001, P(path-free<=real) 0.207

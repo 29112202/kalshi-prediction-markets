@@ -1,0 +1,78 @@
+Jobs reports with a usable Fed market: 61
+jobs_report fed_meeting  days_to_meeting  surprise_pp  fed_E_before  reaction_pp  drift_pp  fed_max_prob
+   U3-21JUL   FED-21SEP           46.000       -0.054         0.259        0.000    -0.001         0.965
+   U3-21AUG   FED-21SEP           18.000       -0.036         0.256        0.000     0.000         0.975
+   U3-21NOV   FED-21DEC           11.000       -0.070         0.255        0.000    -0.003         0.980
+   U3-21DEC   FED-22JAN           19.788       -0.069         0.258        0.000    -0.003         0.970
+   U3-22JAN   FED-22MAR           40.188        0.075         0.519        0.055     0.099         0.745
+   U3-22FEB   FED-22MAR           12.188       -0.132         0.519        0.001    -0.004         0.865
+   U3-22MAR   FED-22MAY           33.229       -0.117         0.912       -0.001     0.031         0.660
+   U3-22APR   FED-22JUN           40.229        0.086         1.492        0.004     0.005         0.810
+   U3-22MAY   FED-22JUN           12.229        0.016         1.501        0.000     0.002         0.895
+   U3-22JUN   FED-22JUL           19.229       -0.077         2.452        0.014     0.083         0.785
+   U3-22JUL   FED-22SEP           47.229       -0.192         3.042        0.070    -0.045         0.590
+   U3-22AUG   FED-22SEP           19.229        0.170         3.160       -0.030     0.044         0.665
+   U3-22SEP   FED-22NOV           26.229       -0.242         3.895        0.022     0.054         0.655
+   U3-22OCT   FED-22DEC           40.271        0.147         4.586       -0.036    -0.030         0.555
+   U3-22NOV   FED-22DEC           12.229       -0.063         4.490        0.004    -0.004         0.915
+   U3-22DEC   FED-23FEB           26.229       -0.256         4.862       -0.044    -0.056         0.495
+   U3-23JAN   FED-23MAR           47.188       -0.122         5.000        0.008     0.004         0.930
+   U3-23FEB   FED-23MAR           12.188        0.098         5.129       -0.041    -0.124         0.495
+   U3-23MAR   FED-23MAY           26.229       -0.141         5.125        0.039     0.013         0.510
+   U3-23APR   FED-23JUN           40.229       -0.109         5.260        0.008    -0.006         0.835
+   U3-23MAY   FED-23JUN           12.229        0.235         5.316       -0.003    -0.020         0.720
+   U3-23JUN   FED-23JUL           19.229       -0.109         5.476        0.003     0.007         0.910
+   U3-23JUL   FED-23SEP           47.229       -0.144         5.549       -0.007    -0.004         0.770
+   U3-23AUG   FED-23SEP           19.229        0.191         5.515       -0.008    -0.006         0.920
+   U3-23SEP   FED-23NOV           26.229        0.056         5.544        0.018    -0.053         0.760
+   U3-23OCT   FED-23DEC           40.271        0.111         5.531       -0.021     0.006         0.835
+   U3-23NOV   FED-23DEC            5.229       -0.214         5.493        0.000       NaN         0.990
+   U3-23DEC   FED-24JAN           26.229       -0.041         5.499        0.002     0.000         0.970
+   U3-24JAN   FED-24MAR           47.188       -0.056         5.428        0.030     0.009         0.765
+   U3-24FEB   FED-24MAR           12.188        0.158         5.489        0.005     0.002         0.970
+   U3-24MAR   FED-24MAY           26.229       -0.041         5.472        0.011     0.009         0.905
+   U3-24APR   FED-24JUN           40.229        0.063         5.472        0.004     0.005         0.930
+   U3-24MAY   FED-24JUN            5.229        0.111         5.491       -0.006       NaN         0.980
+   U3-24JUN   FED-24JUL           26.229        0.088         5.479        0.000    -0.006         0.940
+   U3-24JUL   FED-24SEP           47.229        0.216         5.196       -0.121     0.048         0.680
+   U3-24AUG   FED-24SEP           12.229       -0.054         5.145        0.040    -0.050         0.610
+   U3-24SEP   FED-24NOV           34.271       -0.164         4.625        0.124     0.040         0.510
+   U3-24OCT   FED-24NOV            6.271       -0.000         4.772       -0.011       NaN         0.865
+ KXU3-24NOV   FED-24DEC           12.229        0.090         4.569       -0.036    -0.025         0.695
+ KXU3-24DEC   FED-25JAN           19.229       -0.140         4.486        0.006     0.003         0.935
+ KXU3-25JAN   FED-25MAR           40.188       -0.133         4.460        0.009     0.015         0.875
+ KXU3-25FEB   FED-25MAR           12.188        0.026         4.472        0.014     0.008         0.925
+ KXU3-25MAR   FED-25MAY           33.229        0.032         4.411        0.005    -0.013         0.705
+ KXU3-25APR   FED-25MAY            5.229       -0.045         4.481        0.010       NaN         0.940
+ KXU3-25MAY   FED-25JUN           12.229       -0.032         4.489        0.004    -0.005         0.945
+ KXU3-25JUN   FED-25JUL           27.229       -0.207         4.439        0.043     0.002         0.770
+ KXU3-25JUL   FED-25SEP           47.226        0.029         4.395       -0.115    -0.008         0.575
+ KXU3-25AUG   FED-25SEP           12.226        0.018         4.250       -0.022     0.006         0.845
+ KXU3-25NOV KXFED-26JAN           43.226        0.117         3.701       -0.001     0.009         0.770
+ KXU3-25DEC KXFED-26JAN           19.226       -0.155         3.732        0.015    -0.002         0.900
+ KXU3-26JAN KXFED-26MAR           35.122        0.005         3.730        0.005     0.000         0.900
+ KXU3-26FEB KXFED-26MAR           12.188        0.066         3.750       -0.006     0.009         0.980
+ KXU3-26MAR KXFED-26APR           26.226       -0.117         3.749       -0.002     0.006         0.960
+ KXU3-26APR KXFED-26JUN           40.226        0.003         3.742        0.005    -0.007         0.960
+ KXU3-26MAY KXFED-26JUN           12.226       -0.023         3.750        0.000     0.002         0.975
+ KXU3-26JUN KXFED-26JUL           27.226       -0.113         3.792       -0.024     0.025         0.800
+ KXU3-26JUL KXFED-26SEP           40.226       -0.106         3.880       -0.035    -0.026         0.500
+ KXU3-26AUG KXFED-26SEP           12.226       -0.048         3.864        0.022     0.017         0.560
+ KXU3-26SEP KXFED-26OCT           26.226        0.088         4.061       -0.024     0.006         0.745
+ KXU3-26OCT KXFED-26DEC           33.226       -0.090         4.169        0.022     0.077         0.700
+ KXU3-26NOV KXFED-26DEC            5.226       -0.094         4.255       -0.009       NaN         0.940
+
+Slope of Fed expected-rate change on the jobs surprise (pp per pp):
+  reaction: efficiency needs a NEGATIVE slope; drift: efficiency needs ZERO
+
+                                 sample     outcome  n  slope  ci_lo  ci_hi     p
+                            all reports reaction_pp 61 -0.119 -0.212 -0.033 0.004
+                            all reports    drift_pp 56 -0.017 -0.107  0.066 0.719
+Fed decision uncertain (max prob < 0.9) reaction_pp 35 -0.160 -0.290 -0.045 0.004
+Fed decision uncertain (max prob < 0.9)    drift_pp 34 -0.019 -0.140  0.088 0.751
+
+Robustness (reaction slope):
+                                          sample     outcome  n  slope  ci_lo  ci_hi     p
+without 2 largest reactions (U3-24SEP, U3-24JUL) reaction_pp 59 -0.069 -0.133 -0.008 0.031
+without 2 largest surprises (U3-22DEC, U3-22SEP) reaction_pp 59 -0.144 -0.235 -0.060 0.000
+                            2021-22 reports only reaction_pp 15 -0.116 -0.231  0.050 0.129

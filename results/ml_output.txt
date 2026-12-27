@@ -1,0 +1,89 @@
+Rows: 451 (Fed 60, unemployment 391); price check: start price matches the quote at the start time for 96%
+Rows by year of result: {('fed', 2021): 2, ('fed', 2022): 17, ('fed', 2023): 10, ('fed', 2024): 11, ('fed', 2025): 14, ('fed', 2026): 6, ('unemp', 2021): 5, ('unemp', 2022): 54, ('unemp', 2023): 71, ('unemp', 2024): 103, ('unemp', 2025): 58, ('unemp', 2026): 100}
+
+===== POOLED MODELS — out-of-sample, test years 2023-2026
+
+Fed: 41 contracts, 30 events
+model                        Brier  log loss       Brier minus price [95%]
+M0 market price             0.0695    0.2491
+M1 recalibrated price       0.0664    0.2378     -0.0030 [-0.0145, +0.0105]
+M2 logistic regression      0.0782    0.2692     +0.0087 [-0.0071, +0.0269]
+M3 boosted trees            0.0907    0.3079     +0.0212 [+0.0034, +0.0440]
+  Trading check (buy at quoted price, edge > 2c after fees, hold to result):
+    M1 recalibrated price      15 trades, mean profit +8.1c [-10.0, +25.5]
+    M2 logistic regression     21 trades, mean profit -3.8c [-18.6, +8.2]
+    M3 boosted trees           25 trades, mean profit -13.1c [-24.3, -2.3]
+
+Unemployment: 332 contracts, 46 events
+model                        Brier  log loss       Brier minus price [95%]
+M0 market price             0.1054    0.3345
+M1 recalibrated price       0.1022    0.3218     -0.0032 [-0.0118, +0.0057]
+M2 logistic regression      0.1397    0.4300     +0.0343 [+0.0133, +0.0595]
+M3 boosted trees            0.1179    0.3763     +0.0124 [+0.0032, +0.0222]
+  Trading check (buy at quoted price, edge > 2c after fees, hold to result):
+    M1 recalibrated price     130 trades, mean profit +5.7c [-3.8, +15.5]
+    M2 logistic regression    183 trades, mean profit -7.0c [-14.1, -0.4]
+    M3 boosted trees          149 trades, mean profit -3.2c [-8.3, +2.1]
+
+Both: 373 contracts, 76 events
+model                        Brier  log loss       Brier minus price [95%]
+M0 market price             0.1015    0.3251
+M1 recalibrated price       0.0983    0.3125     -0.0032 [-0.0111, +0.0047]
+M2 logistic regression      0.1330    0.4123     +0.0315 [+0.0120, +0.0537]
+M3 boosted trees            0.1149    0.3688     +0.0134 [+0.0051, +0.0224]
+  Trading check (buy at quoted price, edge > 2c after fees, hold to result):
+    M1 recalibrated price     145 trades, mean profit +6.0c [-2.9, +15.1]
+    M2 logistic regression    204 trades, mean profit -6.6c [-13.2, -0.3]
+    M3 boosted trees          174 trades, mean profit -4.6c [-9.4, -0.0]
+
+===== SEPARATE MODELS — out-of-sample, test years 2023-2026
+
+Fed: 41 contracts, 30 events
+model                        Brier  log loss       Brier minus price [95%]
+M0 market price             0.0695    0.2491
+M1 recalibrated price       0.0778    0.2721     +0.0083 [-0.0073, +0.0263]
+M2 logistic regression      0.1218    0.3732     +0.0524 [+0.0113, +0.0990]
+M3 boosted trees            0.1910    0.5621     +0.1216 [+0.0699, +0.1822]
+  Trading check (buy at quoted price, edge > 2c after fees, hold to result):
+    M1 recalibrated price      32 trades, mean profit -1.5c [-12.4, +8.1]
+    M2 logistic regression     26 trades, mean profit -1.0c [-13.6, +12.2]
+    M3 boosted trees           34 trades, mean profit -6.6c [-16.8, +2.5]
+
+Unemployment: 332 contracts, 46 events
+model                        Brier  log loss       Brier minus price [95%]
+M0 market price             0.1054    0.3345
+M1 recalibrated price       0.1041    0.3284     -0.0014 [-0.0134, +0.0113]
+M2 logistic regression      0.1400    0.4534     +0.0346 [+0.0133, +0.0577]
+M3 boosted trees            0.1203    0.3803     +0.0148 [+0.0018, +0.0281]
+  Trading check (buy at quoted price, edge > 2c after fees, hold to result):
+    M1 recalibrated price     143 trades, mean profit +3.8c [-5.2, +13.0]
+    M2 logistic regression    177 trades, mean profit -3.0c [-10.0, +4.3]
+    M3 boosted trees          157 trades, mean profit +0.3c [-6.0, +7.2]
+
+Both: 373 contracts, 76 events
+model                        Brier  log loss       Brier minus price [95%]
+M0 market price             0.1015    0.3251
+M1 recalibrated price       0.1012    0.3222     -0.0003 [-0.0118, +0.0111]
+M2 logistic regression      0.1380    0.4446     +0.0365 [+0.0165, +0.0580]
+M3 boosted trees            0.1280    0.4002     +0.0266 [+0.0140, +0.0410]
+  Trading check (buy at quoted price, edge > 2c after fees, hold to result):
+    M1 recalibrated price     175 trades, mean profit +2.9c [-4.8, +10.7]
+    M2 logistic regression    203 trades, mean profit -2.7c [-9.2, +3.7]
+    M3 boosted trees          191 trades, mean profit -1.0c [-6.8, +4.9]
+
+M2 coefficients, all data, standardised inputs (size = weight):
+logit         2.624
+unemp        -0.458
+logoi        -0.431
+spread       -0.313
+new1         -0.267
+ladder_pos   -0.257
+days         -0.236
+one_sided     0.185
+fav          -0.142
+new7          0.119
+volat         0.087
+chg7         -0.077
+nstrikes      0.068
+logvol       -0.016
+chg1         -0.004

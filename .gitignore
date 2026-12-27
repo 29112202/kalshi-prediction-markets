@@ -1,0 +1,6 @@
+# Raw data is downloaded, not committed (see README)
+data/
+output/
+__pycache__/
+*.pyc
+.DS_Store
