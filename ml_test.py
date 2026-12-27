@@ -1,6 +1,6 @@
 """
 ml_test.py — Can a model using only the market's own past data beat the market price?
-Plan fixed in advance: see claude/project-log-continued-2.md ("ML plan, fixed before running").
+Plan fixed in advance (inputs, models and settings written down before any model was fitted).
 One row per contract in the main 30-day sample (start price 3-97c), at its path start.
 Walk-forward by year of the result: test 2023, 2024, 2025, 2026, each trained on earlier years only.
 Usage: python ml_test.py   (reads data/ and output/main30_contracts.csv)
